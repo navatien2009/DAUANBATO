@@ -1,5 +1,5 @@
 # Link gốc của từng ảnh trước khi tải về repo (để đối chiếu nguồn). Web không dùng các link này nữa.
-https://cdn.upanhlaylink.com/i/1b8s0pDA.jpg images/logo.jpg
+(ảnh phong cảnh Ba Tơ do tác giả cung cấp, thay logo trường) images/logo.jpg
 https://cdn.upanhlaylink.com/i/Cgu9FlHo.jpg images/welcome-bg.jpg
 https://cdn.upanhlaylink.com/i/sDXS47qx.jpg images/sites/lo-gach-nuoc-nang-1.jpg
 https://cdn.upanhlaylink.com/i/fgRdTHTl.jpg images/sites/lo-gach-nuoc-nang-2.jpg
